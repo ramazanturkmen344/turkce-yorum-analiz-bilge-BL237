@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Y01",
+    "title": "Hasarlı Kutu & Kötü Paketleme",
+    "text": "Paketleme var ya leş gibi olmuştu, kutu paramparça geldi.",
+    "expected_sentiment": "Olumsuz",
+    "expected_topic": "Kargo/Paketleme"
+  },
+  {
+    "id": "Y02",
+    "title": "Yüksek Ses ve Batarya Memnuniyeti",
+    "text": "Ses kalitesi efsane, şarjı da rahat iki gün gidiyor.",
+    "expected_sentiment": "Olumlu",
+    "expected_topic": "Ürün Kalitesi"
+  },
+  {
+    "id": "Y03",
+    "title": "Üstün Fiyat-Performans Övgüsü",
+    "text": "Bu fiyata bu performans gerçekten şaşırtıcı, kesinlikle tavsiye ederim.",
+    "expected_sentiment": "Olumlu",
+    "expected_topic": "Fiyat/Performans"
+  },
+  {
+    "id": "Y04",
+    "title": "Ulaşılamayan Müşteri Hizmetleri",
+    "text": "Müşteri hizmetleri mesajlara hiç dönmüyor, telefona da bakan yok, rezalet.",
+    "expected_sentiment": "Olumsuz",
+    "expected_topic": "Müşteri Hizmetleri"
+  },
+  {
+    "id": "Y05",
+    "title": "Henüz Denenmemiş Sipariş (Nötr)",
+    "text": "Siparişi dün akşam verdim, elime ulaşıp denedikten sonra ayrıntılı değerlendireceğim.",
+    "expected_sentiment": "Nötr",
+    "expected_topic": "Genel"
+  },
+  {
+    "id": "Y06",
+    "title": "Hızlı ve Özenli Kargo Teslimatı",
+    "text": "Kargo 24 saatte kapıdaydı, çok özenli ve sağlam paketlenmiş.",
+    "expected_sentiment": "Olumlu",
+    "expected_topic": "Kargo/Paketleme"
+  },
+  {
+    "id": "Y07",
+    "title": "Dayanıksız Malzeme Şikâyeti",
+    "text": "Malzemesi aşırı ucuz hissettiriyor, ilk haftada kırıldı param çöp oldu.",
+    "expected_sentiment": "Olumsuz",
+    "expected_topic": "Ürün Kalitesi"
+  },
+  {
+    "id": "Y08",
+    "title": "Kutu İçeriği Bilgilendirme (Nötr)",
+    "text": "Kutu içinden Türkçe kullanım kılavuzu, garanti belgesi ve kablo çıktı.",
+    "expected_sentiment": "Nötr",
+    "expected_topic": "Genel"
+  },
+  {
+    "id": "Y09",
+    "title": "Hızlı ve İlgili İade Desteği",
+    "text": "İade talebimi aynı gün onayladılar, müşteri temsilcisi çok ilgiliydi.",
+    "expected_sentiment": "Olumlu",
+    "expected_topic": "Müşteri Hizmetleri"
+  },
+  {
+    "id": "Y10",
+    "title": "Aşırı Pahalı Fiyat Eleştirisi",
+    "text": "Bu kadar yüksek fiyatı kesinlikle hak etmiyor, yarı fiyatına daha iyileri var.",
+    "expected_sentiment": "Olumsuz",
+    "expected_topic": "Fiyat/Performans"
+  },
+  {
+    "id": "Y11",
+    "title": "Geciken Kargo Şikâyeti",
+    "text": "Kargo tam 9 gündür aktarma merkezinde bekliyor, hâlâ teslim edilmedi.",
+    "expected_sentiment": "Olumsuz",
+    "expected_topic": "Kargo/Paketleme"
+  },
+  {
+    "id": "Y12",
+    "title": "Kullanım Öncesi Tarafsız Not (Nötr)",
+    "text": "Ürün bugün elime ulaştı, akşam kurup birkaç gün kullandıktan sonra değerlendireceğim.",
+    "expected_sentiment": "Nötr",
+    "expected_topic": "Genel"
+  }
+]
